@@ -1,0 +1,501 @@
+product_id,product_name,category,price,cost,supplier
+1,Spencer-Peterson Camera,Electronics,45264.03,27653.03,SupplierA
+2,Vincent-Chan Tablet,Electronics,49062.27,33606.3,SupplierE
+3,Miller-Jones Speaker,Electronics,30815.42,13071.22,SupplierE
+4,"Robles, Green and Smith Headphones",Electronics,47356.73,22785.81,SupplierA
+5,Edwards-Gomez Laptop,Electronics,2262.2,1249.37,SupplierC
+6,"Bradley, Romero and Hansen Headphones",Electronics,24140.83,15316.45,SupplierB
+7,"Smith, Frazier and Morrow Laptop",Electronics,46596.7,19007.08,SupplierB
+8,Thompson-Davis Camera,Electronics,30602.88,15724.26,SupplierA
+9,Rodriguez-Parker Camera,Electronics,24367.58,12577.02,SupplierD
+10,"Lewis, Lowe and Rhodes Speaker",Electronics,6699.25,4089.23,SupplierE
+11,"Bright, Lucas and Norris Phone",Electronics,6221.37,2708.77,SupplierE
+12,"Wagner, Andersen and Boone Tablet",Electronics,17913.56,9009.4,SupplierA
+13,Moore and Sons Phone,Electronics,11985.65,6910.75,SupplierB
+14,Robinson-Hawkins Headphones,Electronics,37500.05,24993.8,SupplierE
+15,Guerra and Sons Camera,Electronics,2766.1,1771.77,SupplierB
+16,Perez-Clark Laptop,Electronics,4292.28,1880.08,SupplierB
+17,"Castro, Hoffman and Rodriguez Tablet",Electronics,2664.11,1345.11,SupplierB
+18,"Gill, Clark and Johnson Tablet",Electronics,6920.95,3594.37,SupplierA
+19,Hartman-Garcia Speaker,Electronics,4301.79,2043.61,SupplierE
+20,Hendricks Inc Phone,Electronics,24999.0,15513.52,SupplierC
+21,Martinez Ltd Phone,Electronics,22455.32,11021.42,SupplierC
+22,"Hickman, Dennis and Gomez Camera",Electronics,14987.83,8934.14,SupplierE
+23,Mason Group Tablet,Electronics,16283.52,9158.27,SupplierA
+24,"Le, Robertson and Roth Laptop",Electronics,17658.45,9239.79,SupplierE
+25,Hill-Kennedy Headphones,Electronics,14349.3,6615.98,SupplierB
+26,King Group Camera,Electronics,11911.53,7415.79,SupplierB
+27,Navarro Group Laptop,Electronics,18933.3,12210.35,SupplierB
+28,"Flowers, Gibson and Copeland Laptop",Electronics,48906.53,29808.66,SupplierD
+29,Benson Ltd Laptop,Electronics,1553.84,1011.39,SupplierC
+30,"Hodges, Smith and Hampton Tablet",Electronics,29617.89,14516.43,SupplierA
+31,Small-Smith Laptop,Electronics,14315.08,8344.61,SupplierD
+32,Wolfe-Shaw Laptop,Electronics,43207.25,22268.97,SupplierA
+33,Hernandez Group Phone,Electronics,10683.64,4864.56,SupplierD
+34,Bates PLC Camera,Electronics,3086.85,1517.33,SupplierE
+35,Mcdonald Group Tablet,Electronics,46892.58,31559.47,SupplierC
+36,Reyes Group Tablet,Electronics,40607.06,23441.95,SupplierA
+37,Ramsey LLC Tablet,Electronics,36426.42,21362.61,SupplierD
+38,Evans-Hale Speaker,Electronics,46464.04,29073.49,SupplierA
+39,Peters LLC Camera,Electronics,19711.47,12149.94,SupplierC
+40,"Walker, Gutierrez and Rogers Camera",Electronics,23443.38,13404.47,SupplierE
+41,"Davis, Ramirez and Powell Camera",Electronics,13374.99,9203.21,SupplierD
+42,"Rush, Fleming and Parrish Speaker",Electronics,49634.35,23401.01,SupplierA
+43,Garza-Obrien Tablet,Electronics,40079.65,27466.19,SupplierA
+44,"Simpson, Bennett and Watson Phone",Electronics,38681.29,18905.38,SupplierE
+45,Johnson and Sons Headphones,Electronics,2411.01,1162.78,SupplierC
+46,Bradley LLC Speaker,Electronics,12900.41,7687.47,SupplierE
+47,"Gardner, Burns and Ortiz Laptop",Electronics,6653.17,3795.85,SupplierC
+48,Mclaughlin Inc Tablet,Electronics,42455.84,22635.02,SupplierA
+49,Good LLC Headphones,Electronics,939.1,386.06,SupplierC
+50,Rodgers-Santos Headphones,Electronics,32068.28,18182.16,SupplierD
+51,"Newton, Diaz and Moyer Laptop",Electronics,29188.73,12372.05,SupplierE
+52,Wagner-Arnold Camera,Electronics,16044.31,6725.99,SupplierB
+53,Owens-Thompson Tablet,Electronics,38415.85,18548.84,SupplierD
+54,"Salas, Torres and Johnson Phone",Electronics,11757.24,5318.37,SupplierE
+55,Flores PLC Speaker,Electronics,2954.19,1283.11,SupplierA
+56,York Ltd Phone,Electronics,34379.85,22627.82,SupplierE
+57,Vasquez-Kelly Tablet,Electronics,2576.8,1585.27,SupplierA
+58,Fox-Ingram Speaker,Electronics,49602.57,34353.98,SupplierA
+59,Russell-Campbell Speaker,Electronics,42324.08,27714.75,SupplierE
+60,Parks PLC Speaker,Electronics,2714.29,1276.83,SupplierA
+61,Randolph-Diaz Laptop,Electronics,25593.43,11106.39,SupplierA
+62,Greer-Carrillo Phone,Electronics,10600.07,6053.81,SupplierD
+63,Grant-Jones Laptop,Electronics,32273.41,21389.39,SupplierB
+64,Curtis PLC Laptop,Electronics,16663.76,10605.64,SupplierC
+65,"Nolan, Roach and Rosario Headphones",Electronics,44920.92,23018.14,SupplierC
+66,"Hill, Campbell and Berg Camera",Electronics,2042.29,1042.57,SupplierC
+67,"Bennett, Bates and Thompson Phone",Electronics,45637.7,18604.69,SupplierE
+68,Ortiz-Cameron Phone,Electronics,40497.69,22404.9,SupplierE
+69,Saunders-Bridges Camera,Electronics,35785.59,24405.13,SupplierD
+70,Soto and Sons Camera,Electronics,2113.68,1305.99,SupplierD
+71,Smith LLC Speaker,Electronics,4383.03,1854.87,SupplierB
+72,Avery LLC Camera,Electronics,25423.05,14550.42,SupplierE
+73,Sanchez-Allison Speaker,Electronics,21194.97,13139.05,SupplierE
+74,Bennett Group Laptop,Electronics,30551.55,18262.47,SupplierE
+75,"Acosta, Wilson and Martinez Headphones",Electronics,16188.5,7422.54,SupplierE
+76,Fox Ltd Tablet,Electronics,45597.94,22735.38,SupplierC
+77,Allen Ltd Phone,Electronics,23063.15,14401.93,SupplierA
+78,Smith LLC Speaker,Electronics,12431.8,7705.72,SupplierD
+79,"Johnson, Jackson and Peterson Tablet",Electronics,4444.66,2525.18,SupplierA
+80,Smith-Nash Tablet,Electronics,32839.83,19098.52,SupplierD
+81,Morrison-Weeks Headphones,Electronics,11873.28,7698.0,SupplierB
+82,"Baldwin, Yoder and Lee Camera",Electronics,12624.72,8493.66,SupplierE
+83,"Taylor, Travis and Nelson Speaker",Electronics,7337.94,3508.15,SupplierC
+84,Miller LLC Tablet,Electronics,16035.29,6806.21,SupplierD
+85,Smith Inc Camera,Electronics,49170.76,28165.19,SupplierB
+86,Wood-Johnson Phone,Electronics,43882.08,17757.05,SupplierA
+87,Elliott-West Headphones,Electronics,13537.12,7667.07,SupplierD
+88,Manning Inc Speaker,Electronics,5499.27,3634.13,SupplierD
+89,"Green, Schmidt and Weeks Laptop",Electronics,34657.3,24155.45,SupplierB
+90,"Hill, Davis and Wright Camera",Electronics,43410.56,29327.61,SupplierD
+91,"Montgomery, Ferguson and Marquez Tablet",Electronics,6808.92,4147.17,SupplierB
+92,Allen-Chapman Speaker,Electronics,15022.9,7527.11,SupplierC
+93,Burgess Inc Camera,Electronics,30633.49,13243.83,SupplierA
+94,"Rush, Kim and Conrad Laptop",Electronics,37068.05,18774.49,SupplierD
+95,"Bautista, Jones and Fisher Headphones",Electronics,31726.18,19740.32,SupplierD
+96,Hale-Lane Tablet,Electronics,38004.17,23183.84,SupplierB
+97,Jordan-Norris Speaker,Electronics,38414.81,25926.25,SupplierE
+98,"Pope, Santana and Smith Laptop",Electronics,8036.69,3233.44,SupplierE
+99,Holmes-Baker Tablet,Electronics,33858.4,18150.07,SupplierC
+100,Fitzgerald-Horn Headphones,Electronics,9247.75,5703.64,SupplierC
+101,"Morrow, Nelson and Hernandez Laptop",Electronics,11997.05,6574.24,SupplierA
+102,Williams and Sons Camera,Electronics,26125.04,14566.23,SupplierE
+103,Bryant-Gutierrez Headphones,Electronics,14620.23,7532.64,SupplierB
+104,Mccoy Ltd Phone,Electronics,2575.75,1760.57,SupplierB
+105,Campbell-Harvey Headphones,Electronics,26197.18,14998.97,SupplierE
+106,Rodgers-Wolf Tablet,Electronics,5423.59,2632.81,SupplierA
+107,"Olson, Shaw and Doyle Tablet",Electronics,14055.5,7472.96,SupplierB
+108,Watts Ltd Tablet,Electronics,46990.64,22453.48,SupplierE
+109,"Lindsey, Shelton and Rosales Laptop",Electronics,46263.53,27754.89,SupplierB
+110,Odom Ltd Laptop,Electronics,10738.73,6997.76,SupplierB
+111,"Snyder, Garner and Davenport Laptop",Electronics,30120.38,12407.29,SupplierE
+112,Love-Lopez Camera,Electronics,40050.1,16100.12,SupplierA
+113,Mccoy Inc Tablet,Electronics,10555.48,7204.55,SupplierE
+114,"Ward, Vasquez and Russell Headphones",Electronics,36738.43,20436.42,SupplierD
+115,"Taylor, Serrano and Hendricks Tablet",Electronics,45940.76,28247.84,SupplierA
+116,Freeman-Glover Headphones,Electronics,44499.55,24384.71,SupplierA
+117,Alvarez-Shepherd Phone,Electronics,49657.32,30762.22,SupplierA
+118,Taylor Inc Tablet,Electronics,40280.23,25106.0,SupplierB
+119,Lambert-Johnson Speaker,Electronics,4180.34,1868.69,SupplierC
+120,"Crawford, Holmes and George Tablet",Electronics,22946.47,14241.88,SupplierA
+121,Allen-Dyer Speaker,Electronics,34552.91,23070.35,SupplierA
+122,"Fisher, Cook and Taylor Headphones",Electronics,5471.72,3346.13,SupplierE
+123,Holt Ltd Tablet,Electronics,9924.73,5631.8,SupplierA
+124,"Johns, Patrick and Flynn Speaker",Electronics,31550.61,14947.86,SupplierE
+125,Anderson Inc Headphones,Electronics,43669.68,20352.82,SupplierB
+126,"Davis, Baker and Williams Dress",Clothing,23770.71,12963.41,SupplierB
+127,Hernandez-Miller Hat,Clothing,25087.96,11027.1,SupplierA
+128,Dunn-Camacho Shoes,Clothing,42929.26,26823.65,SupplierA
+129,"Anderson, Dunlap and Miller Jacket",Clothing,3829.43,2172.52,SupplierB
+130,Gray Ltd Hat,Clothing,9316.69,4895.44,SupplierC
+131,"Collins, Phillips and Rowland Shoes",Clothing,19324.37,11114.79,SupplierC
+132,"Lewis, Carter and Bullock Jacket",Clothing,26757.83,18363.91,SupplierC
+133,Perkins-Barajas Pants,Clothing,43814.43,26305.87,SupplierD
+134,Valencia-Garcia Hat,Clothing,19914.4,10099.36,SupplierD
+135,Guerrero PLC Dress,Clothing,5278.4,2289.29,SupplierC
+136,Collins-Diaz Jacket,Clothing,48483.43,24126.28,SupplierD
+137,Lawrence and Sons Shirt,Clothing,9221.62,6334.28,SupplierA
+138,"Martinez, Gonzalez and Young Dress",Clothing,34999.94,21400.56,SupplierD
+139,Clayton PLC Jacket,Clothing,30252.41,18338.0,SupplierA
+140,Lewis Ltd Dress,Clothing,13762.23,6392.99,SupplierD
+141,"Harper, Mathews and Livingston Shirt",Clothing,28331.74,14079.67,SupplierC
+142,Wells-Lloyd Jacket,Clothing,19873.23,10584.19,SupplierD
+143,Lopez-Rice Dress,Clothing,45662.25,21940.49,SupplierB
+144,Watkins Ltd Dress,Clothing,31995.18,13236.04,SupplierD
+145,Weber PLC Jacket,Clothing,11454.85,7590.97,SupplierE
+146,"Shepherd, Cherry and Hunter Pants",Clothing,39087.82,16928.73,SupplierE
+147,"Evans, Schroeder and Steele Shoes",Clothing,16819.37,9780.27,SupplierA
+148,Williamson-Thomas Hat,Clothing,1545.33,793.92,SupplierC
+149,Hall LLC Dress,Clothing,38458.68,21762.55,SupplierA
+150,Williams-Johnson Shoes,Clothing,10917.94,6121.05,SupplierB
+151,"Taylor, Simmons and Gonzales Shoes",Clothing,20078.55,12355.26,SupplierC
+152,Cummings-Ewing Pants,Clothing,45577.36,22763.64,SupplierB
+153,Lee-Boone Shoes,Clothing,36800.05,25097.79,SupplierA
+154,Spencer-Stanley Shirt,Clothing,37878.53,21134.95,SupplierE
+155,Robinson-Walton Jacket,Clothing,39671.5,16371.86,SupplierC
+156,"Cannon, Riggs and Nelson Dress",Clothing,1700.1,1002.15,SupplierB
+157,"Carlson, Mckinney and West Shirt",Clothing,13986.68,6113.48,SupplierD
+158,Palmer-Stevenson Hat,Clothing,20337.17,13127.42,SupplierC
+159,"Boyer, Hudson and Vasquez Shirt",Clothing,4288.09,2364.25,SupplierD
+160,Watson LLC Shirt,Clothing,1229.72,798.18,SupplierE
+161,"Dennis, Lyons and Ramos Pants",Clothing,5230.06,3014.91,SupplierD
+162,Brown Ltd Pants,Clothing,41657.85,27402.16,SupplierC
+163,"Johnson, Elliott and Chapman Jacket",Clothing,25861.6,10526.44,SupplierC
+164,Weaver and Sons Jacket,Clothing,10532.0,5047.79,SupplierE
+165,Fernandez and Sons Jacket,Clothing,19140.75,10122.78,SupplierB
+166,"Parsons, Jones and Cook Jacket",Clothing,28269.31,15406.91,SupplierE
+167,Walters-Collins Shoes,Clothing,12608.39,5108.46,SupplierD
+168,Horne PLC Hat,Clothing,19985.44,10228.97,SupplierE
+169,Perez-Hines Hat,Clothing,5861.06,2738.4,SupplierA
+170,"Alexander, Walker and Wade Jacket",Clothing,38674.69,20657.14,SupplierD
+171,Scott-Mcgee Shoes,Clothing,5892.95,2906.3,SupplierB
+172,"Clark, Copeland and Martin Hat",Clothing,48802.96,20917.77,SupplierB
+173,Powell Ltd Pants,Clothing,43308.97,23687.56,SupplierB
+174,"Hogan, Harris and Crawford Shirt",Clothing,7495.86,4384.68,SupplierD
+175,Anderson PLC Shoes,Clothing,36290.1,20685.06,SupplierB
+176,Miller-Mack Shirt,Clothing,38486.72,18304.56,SupplierC
+177,Clark-Patterson Hat,Clothing,17224.49,7668.06,SupplierC
+178,"Gonzales, Armstrong and Carter Hat",Clothing,28482.96,14866.97,SupplierA
+179,Bailey Inc Dress,Clothing,34674.67,21724.07,SupplierD
+180,Stewart-Barber Shoes,Clothing,25240.87,17361.74,SupplierB
+181,Smith and Sons Dress,Clothing,23337.92,12716.8,SupplierE
+182,"Orr, Maxwell and Ayala Hat",Clothing,49641.39,21069.31,SupplierA
+183,Smith-Boyd Jacket,Clothing,35113.15,18002.72,SupplierA
+184,Lee and Sons Pants,Clothing,26236.98,11450.95,SupplierB
+185,Young Ltd Jacket,Clothing,43552.58,18906.15,SupplierD
+186,Faulkner Inc Jacket,Clothing,8950.74,5736.94,SupplierD
+187,Bridges LLC Pants,Clothing,37575.17,21197.11,SupplierD
+188,Jones-Thomas Shirt,Clothing,15189.18,8060.04,SupplierC
+189,"Chase, Stevens and Hunter Hat",Clothing,46137.53,27821.16,SupplierE
+190,"Lopez, Snow and Green Dress",Clothing,30947.47,15829.31,SupplierB
+191,Miller Ltd Pants,Clothing,14864.74,9000.71,SupplierE
+192,Hudson LLC Hat,Clothing,18877.04,10974.27,SupplierD
+193,Bryan PLC Jacket,Clothing,10925.55,5452.43,SupplierB
+194,Reynolds-Long Pants,Clothing,26456.73,17165.72,SupplierA
+195,Perkins-Dougherty Dress,Clothing,21107.0,9394.82,SupplierA
+196,"Rodriguez, Reynolds and Morgan Shirt",Clothing,15936.11,7271.68,SupplierA
+197,Freeman Group Shoes,Clothing,23200.38,9939.38,SupplierE
+198,Williams-Morales Jacket,Clothing,29925.5,12569.65,SupplierE
+199,Hanna and Sons Pants,Clothing,17575.39,7104.66,SupplierB
+200,Ramirez-Young Dress,Clothing,14567.29,9810.38,SupplierD
+201,"Ruiz, Spencer and Moreno Shoes",Clothing,36601.49,18673.44,SupplierD
+202,Adams-Sanders Dress,Clothing,28275.06,16752.4,SupplierB
+203,"Bradley, Mendoza and Reyes Shirt",Clothing,29835.64,12855.96,SupplierB
+204,"Parsons, Wilkins and Fields Dress",Clothing,9327.1,5308.03,SupplierB
+205,Todd LLC Shoes,Clothing,29572.19,18625.05,SupplierC
+206,Green-Herrera Shoes,Clothing,38712.94,22362.57,SupplierC
+207,Green Group Hat,Clothing,43631.16,26202.65,SupplierD
+208,Oneill-Garcia Pants,Clothing,8820.92,5601.37,SupplierB
+209,"Smith, Burke and Crosby Shirt",Clothing,46512.58,27185.54,SupplierB
+210,"Holmes, Maxwell and Jenkins Pants",Clothing,24035.47,9615.97,SupplierA
+211,"Pugh, Davis and Singleton Shirt",Clothing,7280.26,4675.17,SupplierD
+212,Cook-James Hat,Clothing,23848.61,11704.12,SupplierA
+213,"Allen, Hall and Evans Pants",Clothing,28227.18,14485.99,SupplierD
+214,Bailey Ltd Hat,Clothing,23986.66,11838.1,SupplierE
+215,"English, Daniels and Harris Dress",Clothing,26768.93,17800.96,SupplierB
+216,Cox-Pope Pants,Clothing,47301.75,30749.99,SupplierB
+217,Williams and Sons Jacket,Clothing,28244.05,15450.29,SupplierC
+218,Wheeler-Rogers Hat,Clothing,6451.87,4322.29,SupplierC
+219,Perry-Mann Pants,Clothing,1752.13,893.07,SupplierD
+220,"Lambert, Hinton and Parks Hat",Clothing,17626.58,9293.15,SupplierE
+221,Johnson-Mayo Shoes,Clothing,43876.59,29668.56,SupplierB
+222,"Collins, Trevino and Stephens Jacket",Clothing,19023.19,12934.97,SupplierA
+223,Sanders-Bender Pants,Clothing,22382.99,12485.25,SupplierA
+224,Cochran-Peterson Shoes,Clothing,15864.34,6793.63,SupplierC
+225,"Ross, Vang and Wade Dress",Clothing,25388.27,10254.28,SupplierC
+226,Fischer LLC Shirt,Clothing,32537.3,19278.42,SupplierD
+227,"Johnson, Brown and Smith Shirt",Clothing,49789.02,30435.0,SupplierC
+228,Roman-Robinson Hat,Clothing,3332.74,1905.17,SupplierA
+229,Santiago Group Hat,Clothing,46414.95,32451.92,SupplierD
+230,Thomas-Mccoy Jacket,Clothing,9101.66,5688.36,SupplierE
+231,"David, Moore and Serrano Shirt",Clothing,2390.58,976.91,SupplierB
+232,Fuentes-Blanchard Hat,Clothing,36941.71,24428.59,SupplierB
+233,Lewis-Green Shirt,Clothing,21268.84,13904.31,SupplierA
+234,Kim and Sons Jacket,Clothing,32055.17,13421.42,SupplierA
+235,"Pierce, Bell and Bailey Shoes",Clothing,14235.17,9335.04,SupplierE
+236,Goodwin-Christensen Hat,Clothing,1325.39,863.07,SupplierC
+237,"Taylor, Alvarado and Jensen Hat",Clothing,8876.07,6176.69,SupplierC
+238,"Bautista, Green and Maxwell Shoes",Clothing,1201.48,720.1,SupplierD
+239,Taylor-Scott Hat,Clothing,33647.24,14114.56,SupplierE
+240,Wells-Brown Pants,Clothing,36583.37,15554.91,SupplierD
+241,Smith-Cox Shirt,Clothing,14138.51,6498.13,SupplierE
+242,Lee-Campbell Jacket,Clothing,9061.93,5655.08,SupplierA
+243,Rosario-Marquez Dress,Clothing,14051.28,7098.78,SupplierC
+244,Gould-Burns Jacket,Clothing,28624.58,17429.15,SupplierE
+245,Gonzalez PLC Jacket,Clothing,4864.02,3285.17,SupplierB
+246,"Williams, Burke and Roberts Hat",Clothing,4777.67,2366.14,SupplierA
+247,Larsen-Knight Pants,Clothing,39542.47,18397.44,SupplierC
+248,"Saunders, Adams and Smith Jacket",Clothing,4523.11,2792.04,SupplierB
+249,"Hughes, Gomez and Martinez Dress",Clothing,41946.76,24861.65,SupplierB
+250,Peterson Ltd Hat,Clothing,37913.71,16675.23,SupplierA
+251,Anderson Group Lamp,Home,35442.74,16069.78,SupplierB
+252,"Hernandez, Campbell and Fitzgerald Rug",Home,16119.28,7540.41,SupplierB
+253,Davis LLC Chair,Home,44236.64,20045.11,SupplierC
+254,Burton-Smith Chair,Home,35029.13,16791.69,SupplierD
+255,"Sanders, Carney and Bonilla Chair",Home,29145.46,14708.48,SupplierE
+256,Washington-Ferguson Lamp,Home,41560.25,25190.17,SupplierB
+257,Taylor PLC Sofa,Home,47508.42,27344.28,SupplierB
+258,Carrillo-Noble Rug,Home,28651.21,20002.17,SupplierD
+259,Ballard-Ford Chair,Home,32477.4,19636.01,SupplierC
+260,"Gardner, Guerrero and Mendez Table",Home,17437.97,12041.74,SupplierE
+261,"Davenport, Jones and Curry Mirror",Home,39817.6,17011.17,SupplierB
+262,Taylor Group Chair,Home,11303.62,5406.0,SupplierA
+263,Chambers Ltd Rug,Home,33087.44,15085.48,SupplierB
+264,Stone LLC Lamp,Home,29547.63,15119.07,SupplierD
+265,"Roy, Jackson and Schultz Mirror",Home,29625.34,12150.98,SupplierA
+266,Smith-Smith Mirror,Home,18264.77,12243.0,SupplierB
+267,Roberts-Terrell Lamp,Home,24037.05,12042.6,SupplierA
+268,Cross-Hays Table,Home,45700.87,22479.47,SupplierD
+269,Lopez Ltd Rug,Home,9714.96,3949.37,SupplierE
+270,"Thomas, Higgins and Wood Lamp",Home,29881.95,18178.67,SupplierD
+271,Ferguson-Ramsey Lamp,Home,41787.77,19881.47,SupplierC
+272,King-Clark Rug,Home,17224.97,10396.42,SupplierC
+273,"Weber, Miller and Lambert Sofa",Home,48552.9,32201.73,SupplierE
+274,Gordon-Erickson Sofa,Home,21338.81,13490.86,SupplierE
+275,Acosta Ltd Lamp,Home,29857.26,13412.12,SupplierB
+276,Moss Inc Chair,Home,44386.46,30607.6,SupplierE
+277,Stephens-Dennis Table,Home,47598.95,27150.27,SupplierB
+278,"Lowe, Davis and Brown Table",Home,33338.62,21222.39,SupplierA
+279,"Smith, Newman and Woodard Sofa",Home,15809.04,9955.69,SupplierC
+280,"Willis, Moreno and Davis Lamp",Home,20101.7,10818.26,SupplierB
+281,Powers-Houston Table,Home,44206.26,21678.07,SupplierA
+282,"Harrison, Schneider and Sanchez Table",Home,12191.09,5620.05,SupplierA
+283,Nielsen-Snow Mirror,Home,12614.26,7636.85,SupplierC
+284,Shah-Johnson Sofa,Home,24128.53,12146.63,SupplierD
+285,Alexander-Santos Rug,Home,34495.93,21029.89,SupplierD
+286,Robinson PLC Mirror,Home,19126.43,10310.01,SupplierB
+287,Duran LLC Sofa,Home,19684.91,9754.01,SupplierB
+288,Stuart PLC Lamp,Home,38776.39,25957.16,SupplierD
+289,Franklin PLC Rug,Home,19995.59,8428.08,SupplierD
+290,Rowe-Kelly Mirror,Home,37151.24,21396.47,SupplierB
+291,"Silva, Suarez and Paul Rug",Home,9318.92,4384.99,SupplierC
+292,Johnson Ltd Chair,Home,25322.07,10140.92,SupplierE
+293,Frazier PLC Lamp,Home,45772.01,27173.61,SupplierB
+294,"Gordon, Castro and Coffey Lamp",Home,9804.54,4543.13,SupplierD
+295,Johnson-Washington Sofa,Home,17309.54,10320.18,SupplierD
+296,Garcia-Bass Table,Home,14605.72,7537.21,SupplierD
+297,"Jordan, Hall and Hood Sofa",Home,13420.47,9213.22,SupplierB
+298,Sandoval-Ballard Table,Home,20211.7,11221.63,SupplierA
+299,Fuller-Torres Lamp,Home,40408.33,20361.2,SupplierA
+300,Boyd-Young Mirror,Home,43192.09,27688.94,SupplierA
+301,"Long, Shea and Baker Table",Home,16291.78,9325.49,SupplierD
+302,Marshall Ltd Mirror,Home,23007.26,12558.32,SupplierD
+303,Suarez-Terry Lamp,Home,38682.3,18988.61,SupplierC
+304,Ferguson LLC Mirror,Home,31888.8,18530.29,SupplierD
+305,Johnston and Sons Rug,Home,18954.85,10274.75,SupplierC
+306,Mcdonald LLC Rug,Home,48602.63,21069.32,SupplierB
+307,Brock Ltd Lamp,Home,26819.73,13813.27,SupplierA
+308,Adams and Sons Table,Home,844.36,577.93,SupplierE
+309,Thompson-Frost Chair,Home,10281.85,6619.97,SupplierD
+310,"Gibson, Blair and Phelps Lamp",Home,2902.91,1406.5,SupplierA
+311,Simon Group Lamp,Home,23282.41,9662.71,SupplierE
+312,"Sutton, Shannon and Dennis Mirror",Home,18780.17,9910.5,SupplierC
+313,Dominguez Inc Sofa,Home,27366.05,12413.75,SupplierC
+314,King-Reilly Lamp,Home,1367.19,680.03,SupplierA
+315,Gill-Wiley Rug,Home,6028.32,3734.98,SupplierE
+316,Mann PLC Mirror,Home,20112.62,9102.37,SupplierE
+317,"Thomas, Patterson and Johnson Sofa",Home,6739.7,2988.34,SupplierD
+318,"Green, Ray and Gonzalez Lamp",Home,44689.48,22506.33,SupplierD
+319,Ward-Compton Mirror,Home,31053.44,20980.71,SupplierE
+320,"West, Campos and Holmes Rug",Home,23191.77,9809.21,SupplierC
+321,Martinez PLC Sofa,Home,7764.15,5380.97,SupplierA
+322,Bowen and Sons Lamp,Home,25875.3,15981.09,SupplierC
+323,Davis-Davis Mirror,Home,37588.72,19800.19,SupplierA
+324,Gonzalez-Robertson Table,Home,47542.76,22680.63,SupplierA
+325,Golden-Doyle Lamp,Home,48275.42,30804.23,SupplierE
+326,Perez-Nichols Chair,Home,49748.46,29086.65,SupplierE
+327,Woodard-Patel Table,Home,34865.73,14457.05,SupplierE
+328,Castaneda-Leonard Lamp,Home,11152.86,7591.12,SupplierC
+329,"Marquez, Farmer and Anthony Mirror",Home,34598.73,15767.13,SupplierE
+330,Rose-Schroeder Mirror,Home,2764.24,1436.3,SupplierB
+331,"Reynolds, Hernandez and Johnson Mirror",Home,14603.17,5863.4,SupplierB
+332,Martinez-King Sofa,Home,39211.5,23415.69,SupplierC
+333,Hernandez-Grant Chair,Home,23390.84,14901.78,SupplierC
+334,"Mercer, Alexander and Dougherty Sofa",Home,11455.52,4644.32,SupplierC
+335,Lee PLC Table,Home,3654.26,1777.25,SupplierE
+336,"French, Freeman and Mays Lamp",Home,29601.75,17477.82,SupplierC
+337,Lopez-Thomas Rug,Home,19757.46,13414.56,SupplierA
+338,Schroeder PLC Chair,Home,17359.5,8747.62,SupplierD
+339,"Rodriguez, Hall and Snow Table",Home,23366.4,14551.93,SupplierB
+340,Meza PLC Rug,Home,35037.41,21088.87,SupplierC
+341,Johnson Inc Lamp,Home,2097.19,1375.1,SupplierA
+342,"Medina, Mccoy and Vaughn Mirror",Home,24583.66,17097.54,SupplierA
+343,Jenkins LLC Table,Home,37526.54,20972.74,SupplierC
+344,Meza PLC Chair,Home,37667.45,20169.03,SupplierD
+345,Peterson-Scott Sofa,Home,8217.07,4728.77,SupplierE
+346,Shields PLC Chair,Home,28462.18,14931.77,SupplierA
+347,Johnson Inc Chair,Home,28043.75,15346.3,SupplierB
+348,Ramirez and Sons Lamp,Home,46098.23,20260.6,SupplierE
+349,Robinson Group Sofa,Home,5300.5,2467.34,SupplierA
+350,"Garcia, Smith and Williams Rug",Home,14822.77,9775.15,SupplierD
+351,"Graham, Smith and Jacobs Rug",Home,20721.55,12958.93,SupplierD
+352,Davis LLC Rug,Home,14304.55,9028.31,SupplierA
+353,Kelly-Peters Mirror,Home,44295.51,30478.5,SupplierC
+354,Flynn PLC Rug,Home,27013.54,13983.61,SupplierD
+355,Buck Ltd Lamp,Home,37963.0,18445.65,SupplierD
+356,Smith-Garner Table,Home,46233.57,20957.12,SupplierC
+357,"Herrera, Vega and Guerrero Sofa",Home,26866.95,13439.29,SupplierD
+358,"Perkins, Pena and Mitchell Mirror",Home,9027.4,6068.07,SupplierD
+359,"Gilbert, Rodgers and Day Rug",Home,32828.66,22726.43,SupplierD
+360,"Brown, Bishop and Montes Table",Home,32002.64,18742.75,SupplierB
+361,Lawrence Group Rug,Home,31186.05,21820.04,SupplierE
+362,Harding-Sanders Rug,Home,36741.33,25118.09,SupplierC
+363,Williams Group Rug,Home,12872.07,7347.27,SupplierD
+364,Payne-Hoffman Mirror,Home,5002.84,2556.89,SupplierE
+365,"Gonzalez, Ferguson and Morris Mirror",Home,19772.3,10942.0,SupplierB
+366,"Olson, Simpson and Castro Table",Home,23159.56,14287.55,SupplierB
+367,Soto-Mercado Table,Home,23872.36,14653.76,SupplierB
+368,Miller-Lambert Chair,Home,7066.18,2963.86,SupplierA
+369,"Wright, Richardson and Burgess Table",Home,29091.31,15644.08,SupplierE
+370,Olson PLC Lamp,Home,49490.81,31625.92,SupplierD
+371,Allen and Sons Rug,Home,32248.27,20674.56,SupplierC
+372,"Baker, Duran and Mclaughlin Table",Home,12620.74,7782.12,SupplierA
+373,"Byrd, Clark and Sanchez Sofa",Home,37556.12,22706.7,SupplierD
+374,Pope-Adams Rug,Home,49778.96,32786.95,SupplierA
+375,Gonzales-Ferguson Lamp,Home,47899.95,31853.81,SupplierE
+376,Allen-Moore Fiction,Books,35931.85,20915.68,SupplierE
+377,Ware Inc Fiction,Books,22206.8,14397.25,SupplierA
+378,Reyes-Hendricks Textbook,Books,40677.29,26378.91,SupplierA
+379,Miller Inc Textbook,Books,20271.76,13748.65,SupplierD
+380,Hancock PLC Comic,Books,39477.46,17018.22,SupplierC
+381,Turner-Wood Magazine,Books,37802.1,16388.54,SupplierB
+382,Romero Group Textbook,Books,20938.21,10509.94,SupplierB
+383,Baker Inc Comic,Books,10899.21,4677.26,SupplierA
+384,"Morris, Cooke and Taylor Comic",Books,45010.17,24641.86,SupplierB
+385,Stone Group Textbook,Books,17450.92,10588.49,SupplierC
+386,Small-Velasquez Comic,Books,35128.3,20039.62,SupplierE
+387,"Maldonado, Russell and Thornton Fiction",Books,38185.48,16969.9,SupplierC
+388,Brown Inc Fiction,Books,11440.57,5849.05,SupplierC
+389,Young-Richardson Textbook,Books,15679.81,9639.18,SupplierE
+390,Hernandez-Robbins Textbook,Books,24026.6,12781.16,SupplierC
+391,Zhang-Brooks Non-Fiction,Books,37314.79,22706.97,SupplierB
+392,King Ltd Magazine,Books,14970.48,7713.81,SupplierB
+393,Doyle-Brown Fiction,Books,42620.5,24505.47,SupplierB
+394,Harris-Jackson Magazine,Books,1097.3,558.8,SupplierE
+395,"Pittman, Washington and Hammond Magazine",Books,20589.31,12055.82,SupplierB
+396,"Wong, Lee and Hudson Textbook",Books,32370.65,18650.05,SupplierE
+397,Patterson LLC Textbook,Books,26405.2,13556.26,SupplierD
+398,Taylor Inc Non-Fiction,Books,43603.72,23747.27,SupplierD
+399,Vasquez and Sons Comic,Books,1204.51,823.99,SupplierC
+400,Lopez Ltd Non-Fiction,Books,15810.76,7388.26,SupplierC
+401,Ward Ltd Magazine,Books,39011.71,24841.97,SupplierB
+402,"Roberts, Young and Armstrong Textbook",Books,25190.12,14379.08,SupplierA
+403,"Chambers, Koch and Hansen Magazine",Books,44957.67,27982.25,SupplierC
+404,Snyder-Harvey Fiction,Books,20225.32,8689.85,SupplierC
+405,Edwards-Henderson Magazine,Books,3826.29,2165.62,SupplierE
+406,Carter and Sons Magazine,Books,43694.47,30198.61,SupplierA
+407,Fisher-Rodriguez Comic,Books,28551.76,13544.71,SupplierC
+408,"Fowler, Davies and Mack Non-Fiction",Books,34640.1,20619.25,SupplierB
+409,Park LLC Non-Fiction,Books,34637.05,18593.86,SupplierA
+410,"Jackson, Hughes and Braun Magazine",Books,13655.29,6598.82,SupplierB
+411,Andrews-Davis Fiction,Books,45353.98,19945.08,SupplierC
+412,Hutchinson Ltd Fiction,Books,10782.74,5102.2,SupplierE
+413,Thompson-Choi Comic,Books,23481.43,13174.96,SupplierA
+414,Williams-Wilson Textbook,Books,39605.8,16710.33,SupplierD
+415,Lopez PLC Fiction,Books,22373.95,12144.82,SupplierA
+416,Ayala-Young Magazine,Books,29674.11,17195.79,SupplierC
+417,Jackson-Paul Magazine,Books,975.32,515.87,SupplierA
+418,"Henderson, Cuevas and Proctor Comic",Books,38981.1,17870.48,SupplierE
+419,"Morris, Evans and Weeks Comic",Books,49615.77,23593.5,SupplierD
+420,Hoffman and Sons Magazine,Books,13901.79,8192.86,SupplierC
+421,James LLC Magazine,Books,24422.34,11847.93,SupplierC
+422,Woodward Inc Textbook,Books,43429.42,20616.23,SupplierC
+423,Miller-Brown Magazine,Books,25401.58,14930.45,SupplierA
+424,"Chen, Sullivan and Morales Non-Fiction",Books,24635.23,12213.22,SupplierE
+425,Wade Ltd Comic,Books,25041.5,11359.79,SupplierD
+426,Carter-Arias Textbook,Books,5181.11,3412.33,SupplierC
+427,"Copeland, Brown and Stewart Magazine",Books,41216.61,18880.45,SupplierA
+428,Smith Group Non-Fiction,Books,11054.21,6085.72,SupplierC
+429,Boyd Inc Magazine,Books,23857.84,14444.11,SupplierE
+430,Hudson Inc Non-Fiction,Books,28764.92,12840.06,SupplierB
+431,"Thomas, Massey and Hernandez Non-Fiction",Books,38436.67,24435.86,SupplierB
+432,Kim-Hall Magazine,Books,33298.24,16572.68,SupplierE
+433,"Lawrence, Spencer and Allison Comic",Books,32847.79,20911.71,SupplierC
+434,"Prince, Owens and Figueroa Non-Fiction",Books,46675.76,25279.33,SupplierC
+435,"Duke, Martinez and Douglas Textbook",Books,7676.83,3839.31,SupplierC
+436,Thompson Group Textbook,Books,22760.54,12008.22,SupplierD
+437,Franklin Group Comic,Books,780.79,532.5,SupplierA
+438,Dunn Ltd Comic,Books,18003.79,11551.44,SupplierD
+439,Lawson Inc Textbook,Books,1464.24,895.09,SupplierB
+440,Donovan-Wade Textbook,Books,15092.45,7727.97,SupplierC
+441,Powers-Dennis Comic,Books,39650.54,19734.29,SupplierE
+442,"Ward, Hess and Cox Non-Fiction",Books,39974.99,23396.03,SupplierD
+443,Taylor and Sons Textbook,Books,5788.31,2737.53,SupplierC
+444,Fisher-Pennington Comic,Books,47103.96,27220.53,SupplierA
+445,Pacheco-Petersen Comic,Books,34546.15,23238.03,SupplierD
+446,Doyle-Davenport Non-Fiction,Books,14367.06,8361.79,SupplierD
+447,Williams-Farmer Fiction,Books,5521.28,3267.98,SupplierC
+448,Smith-Macias Magazine,Books,18787.72,12720.82,SupplierA
+449,Rhodes and Sons Comic,Books,7147.09,4466.56,SupplierC
+450,"Levy, Nguyen and Davis Comic",Books,41303.38,27350.49,SupplierE
+451,Smith PLC Textbook,Books,28917.36,16440.99,SupplierD
+452,Patterson-Hood Non-Fiction,Books,16728.18,9434.29,SupplierC
+453,"Taylor, Lawson and Rodriguez Magazine",Books,26785.86,13056.12,SupplierA
+454,Spence and Sons Non-Fiction,Books,38718.99,16277.51,SupplierC
+455,"King, Brown and Harris Textbook",Books,45302.62,24180.37,SupplierB
+456,Robinson-Martinez Non-Fiction,Books,16402.72,7681.47,SupplierC
+457,"Fuller, Miller and Strong Textbook",Books,10349.77,7156.16,SupplierC
+458,"Morales, Jensen and Parsons Textbook",Books,30379.04,20651.8,SupplierB
+459,Solis-Ford Fiction,Books,32290.89,17056.03,SupplierD
+460,"West, Carter and Terry Fiction",Books,41667.89,17420.76,SupplierE
+461,"Schmidt, Miller and Ramos Textbook",Books,1301.96,691.55,SupplierA
+462,"Brown, Smith and Gonzalez Magazine",Books,43717.5,21776.61,SupplierE
+463,Roberts LLC Comic,Books,14491.0,7247.32,SupplierA
+464,"Wright, Fuller and Dominguez Fiction",Books,28482.69,19717.66,SupplierA
+465,"Kim, Hernandez and Powell Magazine",Books,8332.08,4616.39,SupplierA
+466,"Bowers, Thomas and Brown Magazine",Books,46163.6,26913.81,SupplierB
+467,"Bowman, Barajas and Boyer Fiction",Books,38472.21,20362.72,SupplierC
+468,Reyes-Duncan Comic,Books,22838.79,15168.66,SupplierB
+469,Perez Ltd Textbook,Books,4114.78,2445.63,SupplierC
+470,Blackwell-Cortez Comic,Books,26621.84,16180.11,SupplierD
+471,Murray-Santos Fiction,Books,20372.57,9944.75,SupplierE
+472,Oconnell PLC Comic,Books,1434.15,670.56,SupplierD
+473,Rice Ltd Non-Fiction,Books,13313.22,6215.5,SupplierC
+474,"Riley, Hahn and Ramirez Magazine",Books,23158.79,13886.49,SupplierE
+475,Baker LLC Textbook,Books,44715.56,27476.43,SupplierE
+476,"Stone, Miranda and Torres Non-Fiction",Books,9847.95,4377.27,SupplierC
+477,Robles-Schmidt Non-Fiction,Books,5494.38,3077.0,SupplierA
+478,Ryan-Gonzalez Non-Fiction,Books,27233.77,18693.21,SupplierC
+479,Brown-Kerr Textbook,Books,46459.04,27756.96,SupplierB
+480,Russo Inc Textbook,Books,8582.8,5984.8,SupplierB
+481,Williams-Garcia Non-Fiction,Books,38731.09,15809.6,SupplierD
+482,Johnson-Jimenez Fiction,Books,41790.78,21419.21,SupplierD
+483,Torres-Smith Non-Fiction,Books,19330.62,10323.4,SupplierD
+484,Jackson-Mcneil Non-Fiction,Books,10678.8,5490.52,SupplierA
+485,Keith-Lopez Fiction,Books,48477.57,26760.15,SupplierE
+486,Yang LLC Magazine,Books,6524.34,4090.64,SupplierA
+487,Bass-Phillips Comic,Books,37161.78,18860.24,SupplierC
+488,"Moore, Lutz and Zhang Comic",Books,9953.57,6923.16,SupplierE
+489,Dominguez and Sons Textbook,Books,24159.96,13351.29,SupplierD
+490,"Fields, Walker and Lewis Fiction",Books,859.15,550.74,SupplierD
+491,"Fox, Hart and King Fiction",Books,18056.71,12345.73,SupplierA
+492,Johnson-Andersen Comic,Books,47324.06,28186.24,SupplierB
+493,Ferrell PLC Fiction,Books,32696.42,21025.46,SupplierD
+494,West LLC Fiction,Books,47589.8,22958.03,SupplierC
+495,"Oliver, Payne and Turner Fiction",Books,7466.42,3544.31,SupplierE
+496,Norman Inc Fiction,Books,6833.44,3052.69,SupplierD
+497,"Scott, Watts and Moore Fiction",Books,3528.48,2260.75,SupplierC
+498,Johnson and Sons Textbook,Books,31068.97,20100.86,SupplierD
+499,"Clark, Lindsey and Long Non-Fiction",Books,9144.56,5080.53,SupplierB
+500,Carlson and Sons Non-Fiction,Books,18570.87,12581.51,SupplierB
